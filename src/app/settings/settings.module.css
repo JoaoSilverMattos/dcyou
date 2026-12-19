@@ -1,0 +1,35 @@
+.page { min-height: 100vh; }
+.cols { max-width: 680px; margin: 0 auto; padding: 20px 16px 80px; }
+.h1 { font: 400 56px/1 var(--f-serif); margin: 0 0 24px; letter-spacing: -.02em; }
+.section { border-top: 1px solid var(--line); padding: 26px 0; }
+.section h2 { font: 400 28px var(--f-serif); margin: 0 0 6px; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 14px; }
+.form { display: grid; gap: 14px; margin-top: 14px; }
+.form label { display: grid; gap: 6px; font-size: 13px; color: var(--ink-2); }
+.form input:not([type="checkbox"]), .form textarea {
+  font: inherit; font-size: 15px; color: var(--ink); background: var(--paper-2);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; outline: none; width: 100%;
+}
+.form input:focus, .form textarea:focus { border-color: var(--accent); }
+.prefix { display: flex; align-items: center; background: var(--paper-2); border: 1px solid var(--line); border-radius: 10px; padding-left: 12px; }
+.prefix i { font-style: normal; color: var(--ink-3); white-space: nowrap; font-size: 14px; }
+.prefix input { border: 0 !important; background: none !important; padding-left: 2px !important; }
+.check { display: flex !important; align-items: center; gap: 10px; color: var(--ink) !important; font-size: 14.5px !important; }
+.check input { accent-color: var(--accent); width: 16px; height: 16px; }
+.err { color: var(--danger); font-size: 14px; }
+.accounts { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; }
+.accounts li:not(:global(.notice)) {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px;
+}
+.accounts li div { display: grid; min-width: 0; }
+.accounts li span { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* servidores do Discord */
+.guilds { display: grid; gap: 12px; }
+.guildList { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; max-height: 420px; overflow-y: auto; }
+.guildList li { display: flex; align-items: center; gap: 12px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 14px; }
+.guildList img, .gph { width: 34px; height: 34px; border-radius: 10px; object-fit: cover; flex: none; display: grid; place-items: center; background: var(--paper-2); font-weight: 600; }
+.guildList b { flex: 1; min-width: 0; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.switch { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink-2); cursor: pointer; }
+.switch input { width: 18px; height: 18px; accent-color: var(--accent); }
